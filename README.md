@@ -25,7 +25,7 @@ This project uses **cosine similarity** on movie features (like cast, crew, and 
 ---
 
 ## 📂 Project Structure
-
+```
 Netflix-Movie-Recommender/
 │
 ├── netflix.ipynb # Jupyter Notebook with code
@@ -35,4 +35,7 @@ Netflix-Movie-Recommender/
 ├── Netflix_PPT.pptx
 ├── analysis.ipynb # analysis of Netflix Movies
 └── README.md # Project documentation
+
+```
+
 
